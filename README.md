@@ -1,8 +1,8 @@
 # Agentic AI Patterns
 
-A notebook-first repository of practical patterns for building agentic AI systems with Python, LangChain, LangGraph, LangSmith, tools, retrieval, and evaluation.
+Agentic AI engineering patterns implemented in Python notebooks using LangChain, LangGraph, LangSmith, retrieval, tools and evaluation.
 
-## Architecture / workflow
+## Workflow
 
 ```mermaid
 flowchart LR
@@ -14,13 +14,11 @@ flowchart LR
     E --> F[Response]
 ```
 
-Architecture patterns covered across the notebooks.
-
 ## Engineering patterns
 
-- LangChain tools, structured outputs and LangGraph workflow design.
-- Retrieval, routing, guardrails, prompt injection testing and failure handling.
-- Model selection, LangSmith evaluation and regression testing.
+- Implemented LangChain tools, structured outputs and LangGraph workflow patterns.
+- Developed retrieval, routing, guardrail, prompt-injection testing and recovery patterns.
+- Integrated model selection, LangSmith evaluation and regression testing patterns.
 - Streaming, human review, multimodal workflows, SQL agents and OCR.
 - Observability, PEFT, MLflow and Airflow integration patterns.
 
@@ -50,4 +48,3 @@ Architecture patterns covered across the notebooks.
 
 Open the notebooks in Jupyter or VS Code. Install the dependencies in `requirements.txt` and configure model or service credentials only for notebooks that require them.
 
-Configure optional integrations according to the selected notebook.
