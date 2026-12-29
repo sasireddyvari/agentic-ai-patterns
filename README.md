@@ -1,8 +1,8 @@
-# Tips and Tricks for Agentic AI
+# Agentic AI Patterns
 
 A notebook-first repository of practical patterns for building agentic AI systems with Python, LangChain, LangGraph, LangSmith, tools, retrieval, and evaluation.
 
-## What this repo focuses on
+## Topics
 
 - General agentic AI patterns across domains
 - Python-first implementation notes
@@ -43,29 +43,10 @@ A notebook-first repository of practical patterns for building agentic AI system
 - `notebooks/17_langsmith_evals_and_regression_testing.ipynb`
 - `notebooks/18_multimodal_agent_patterns.ipynb`
 
-## How to use
+## Usage
 
-Open the notebooks in Jupyter or VS Code and run them top to bottom.
+Open the notebooks in Jupyter or VS Code. Install the dependencies in `requirements.txt` and configure model or service credentials only for notebooks that require them.
 
-The examples are written to be:
+## Scope
 
-- easy to adapt
-- safe for offline study
-- useful for production-minded demos
-- reusable across many business domains
-
-## Important note
-
-The notebooks intentionally show where you can swap in stronger local or hosted models later.
-For example, the code comments highlight how a larger model, GPU serving, or vLLM endpoint would fit into the flow.
-
-## Good places to extend
-
-- Add real LangSmith trace screenshots once you connect a project
-- Add a notebook for prompt evaluation experiments
-- Add a notebook for agent memory and state management
-- Add a notebook for prompt injection red-team tests
-- Add a notebook for comparing local, hosted, and GPU-backed models
-- Add a notebook for more advanced multimodal workflows like audio and video
-- Add a notebook for enterprise decision simulation and digital twins
-- Add an end-to-end mini app that uses the notebook patterns
+Notebook-based reference implementations and design notes. Some examples describe optional integrations rather than complete deployments. Use the tested application repositories for end-to-end execution examples.
