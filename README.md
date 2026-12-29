@@ -73,12 +73,4 @@ Open the notebooks in Jupyter or VS Code. Install the dependencies in `requireme
 
 ## Limitations
 
-Notebook-based reference implementations and design notes. Some examples describe optional integrations rather than complete deployments. Use the tested application repositories for end-to-end execution examples.
-
-## Testing and benchmarks
-
-Run individual notebooks and inspect their evaluation outputs. No unified automated regression suite or measured benchmark is established.
-
-## License
-
-No explicit license file is present.
+Notebook-based examples and design notes. Configure optional integrations according to the selected notebook.
