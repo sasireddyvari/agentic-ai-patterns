@@ -2,12 +2,6 @@
 
 A notebook-first repository of practical patterns for building agentic AI systems with Python, LangChain, LangGraph, LangSmith, tools, retrieval, and evaluation.
 
-**Status:** Notebook-based engineering reference.
-
-## Problem and approach
-
-Agent systems combine orchestration, tools, model decisions and evaluation. The notebooks isolate these patterns for focused experimentation.
-
 ## Architecture / workflow
 
 ```mermaid
@@ -20,30 +14,15 @@ flowchart LR
     E --> F[Response]
 ```
 
-Conceptual reference architecture across notebooks, not a single deployed graph.
+Architecture patterns covered across the notebooks.
 
-## Advantages and trade-offs
+## Engineering patterns
 
-Small examples isolate engineering concepts and make them easier to adapt. Integrating them into a service requires independent testing, configuration and operational controls.
-
-## Core capabilities
-
-- General agentic AI patterns across domains
-- Python-first implementation notes
-- LangChain tool usage and structured outputs
-- LangGraph workflow design
-- LangSmith tracing, datasets, and evals
-- Retrieval, routing, and guardrails
-- Prompt and chain design tips
-- Evaluation and debugging habits
-- Modern tricks like streaming, human review, and fallback paths
-- Full-stack AI capability patterns across text, tools, memory, multimodal, and orchestration
-- Safety testing, structured outputs, and model selection patterns
-- Observability and adaptation patterns with Grafana and PEFT
-- MLOps patterns with MLflow and Airflow
-- SQL agents, OCR pipelines, tool routing, and failure-handling patterns for production systems
-- A practical eval-and-regression mindset for keeping agents reliable over time
-- An end-to-end stack playbook that ties everything together
+- LangChain tools, structured outputs and LangGraph workflow design.
+- Retrieval, routing, guardrails, prompt injection testing and failure handling.
+- Model selection, LangSmith evaluation and regression testing.
+- Streaming, human review, multimodal workflows, SQL agents and OCR.
+- Observability, PEFT, MLflow and Airflow integration patterns.
 
 ## Repository structure
 
@@ -71,6 +50,4 @@ Small examples isolate engineering concepts and make them easier to adapt. Integ
 
 Open the notebooks in Jupyter or VS Code. Install the dependencies in `requirements.txt` and configure model or service credentials only for notebooks that require them.
 
-## Limitations
-
-Notebook-based examples and design notes. Configure optional integrations according to the selected notebook.
+Configure optional integrations according to the selected notebook.
