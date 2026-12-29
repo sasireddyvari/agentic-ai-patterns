@@ -2,7 +2,31 @@
 
 A notebook-first repository of practical patterns for building agentic AI systems with Python, LangChain, LangGraph, LangSmith, tools, retrieval, and evaluation.
 
-## Topics
+**Status:** Notebook-based engineering reference.
+
+## Problem and approach
+
+Agent systems combine orchestration, tools, model decisions and evaluation. The notebooks isolate these patterns for focused experimentation.
+
+## Architecture / workflow
+
+```mermaid
+flowchart LR
+    A[Request] --> B[Routing and policy]
+    B --> C[Tools and retrieval]
+    B --> D[Model reasoning]
+    C --> E[Validation and evaluation]
+    D --> E
+    E --> F[Response]
+```
+
+Conceptual reference architecture across notebooks, not a single deployed graph.
+
+## Advantages and trade-offs
+
+Small examples isolate engineering concepts and make them easier to adapt. Integrating them into a service requires independent testing, configuration and operational controls.
+
+## Core capabilities
 
 - General agentic AI patterns across domains
 - Python-first implementation notes
@@ -21,7 +45,7 @@ A notebook-first repository of practical patterns for building agentic AI system
 - A practical eval-and-regression mindset for keeping agents reliable over time
 - An end-to-end stack playbook that ties everything together
 
-## Included notebooks
+## Repository structure
 
 - `notebooks/00_overview.ipynb`
 - `notebooks/01_langchain_tools.ipynb`
@@ -43,10 +67,18 @@ A notebook-first repository of practical patterns for building agentic AI system
 - `notebooks/17_langsmith_evals_and_regression_testing.ipynb`
 - `notebooks/18_multimodal_agent_patterns.ipynb`
 
-## Usage
+## Installation and usage
 
 Open the notebooks in Jupyter or VS Code. Install the dependencies in `requirements.txt` and configure model or service credentials only for notebooks that require them.
 
-## Scope
+## Limitations
 
 Notebook-based reference implementations and design notes. Some examples describe optional integrations rather than complete deployments. Use the tested application repositories for end-to-end execution examples.
+
+## Testing and benchmarks
+
+Run individual notebooks and inspect their evaluation outputs. No unified automated regression suite or measured benchmark is established.
+
+## License
+
+No explicit license file is present.
